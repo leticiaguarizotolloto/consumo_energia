@@ -76,5 +76,3 @@ Com o servidor iniciado, acesse a interface web pelo navegador:
 http://localhost:3000
 
 ---
-
-**Projeto desenvolvido para fins acadêmicos.**
