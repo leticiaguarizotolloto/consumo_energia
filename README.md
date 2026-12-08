@@ -74,5 +74,3 @@ node server.js
 Com o servidor iniciado, acesse a interface web pelo navegador:
 
 http://localhost:3000
-
----
